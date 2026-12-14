@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+# large regenerated prediction dumps (rerun scripts/run_all.py)
+results/preds_backtest.csv
+results/conformal_intervals.csv
+results/horizon_backtest.csv
+results/cv_grid.csv
+results/supervised.csv
+# draft manuscripts stay out of the public repo (double-blind review)
+*.docx
+~$*
+results/run_log.txt

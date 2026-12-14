@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering\small
+\caption{Feature ablation, test MAE (pp).}\label{tab:abl}
+\begin{tabular}{lrrr}
+\toprule
+model & covariates-only (no lag) & full (lag + 13 covariates) & lag-only \\
+\midrule
+LightGBM & 8.383 & 1.919 & 1.725 \\
+LightGBM ($\Delta$) & 1.554 & 1.655 & 1.641 \\
+Random Forest & 10.620 & 1.861 & 1.807 \\
+Random Forest ($\Delta$) & 1.412 & 1.423 & 1.698 \\
+Ridge & 10.498 & 1.487 & 1.543 \\
+Ridge ($\Delta$) & 1.526 & 1.526 & 1.527 \\
+XGBoost & 9.595 & 2.145 & 1.761 \\
+XGBoost ($\Delta$) & 1.460 & 1.490 & 1.593 \\
+\bottomrule
+\end{tabular}
+\end{table}
