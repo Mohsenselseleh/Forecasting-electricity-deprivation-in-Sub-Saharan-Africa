@@ -15,6 +15,7 @@ interactive app lets you explore every result.
 ## Quick start
 
 ```bash
+python -m venv venv
 pip install -r requirements.txt
 python scripts/run_all.py            # ~30-40 min on a laptop CPU; --fast for a ~5 min smoke run
 python scripts/make_paper_assets.py  # paper figures (PDF/PNG) + LaTeX tables
