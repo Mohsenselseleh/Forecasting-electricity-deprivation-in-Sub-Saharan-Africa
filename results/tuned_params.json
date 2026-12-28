@@ -1,0 +1,58 @@
+{
+  "Ridge": {
+    "alpha": 0.0001
+  },
+  "Ridge (\u0394)": {
+    "alpha": 100000.0
+  },
+  "Random Forest": {
+    "max_depth": 4,
+    "min_samples_leaf": 5
+  },
+  "Random Forest (\u0394)": {
+    "max_depth": null,
+    "min_samples_leaf": 10
+  },
+  "XGBoost": {
+    "max_depth": 2,
+    "learning_rate": 0.1,
+    "n_estimators": 300
+  },
+  "XGBoost (\u0394)": {
+    "max_depth": 2,
+    "learning_rate": 0.03,
+    "n_estimators": 300
+  },
+  "LightGBM": {
+    "num_leaves": 7,
+    "learning_rate": 0.03,
+    "n_estimators": 300
+  },
+  "LightGBM (\u0394)": {
+    "num_leaves": 7,
+    "learning_rate": 0.03,
+    "n_estimators": 300
+  },
+  "MLP": {
+    "hidden_layer_sizes": [
+      64,
+      32,
+      16
+    ],
+    "alpha": 0.1
+  },
+  "MLP (\u0394)": {
+    "hidden_layer_sizes": [
+      64,
+      32,
+      16
+    ],
+    "alpha": 0.01
+  },
+  "LSTM": {
+    "epochs": 150
+  },
+  "LSTM (\u0394)": {
+    "epochs": 5
+  }
+}

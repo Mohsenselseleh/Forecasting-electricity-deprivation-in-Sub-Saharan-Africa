@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering\small
+\caption{One-step-ahead test performance, 2021--2024 (192 matched country-years). $\Delta$ models learn the annual change. $R^2$($\Delta$) is relative to the zero-change forecast; MASE scales errors by each country's in-sample mean absolute change.}\label{tab:main}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & MAE & RMSE & $R^2$ & MAE($\Delta$) & $R^2$($\Delta$) & MASE \\
+\midrule
+Random Forest ($\Delta$) & \textbf{1.423} & \textbf{2.350} & \textbf{0.991} & \textbf{1.423} & \textbf{0.409} & 0.938 \\
+LSTM ($\Delta$) & 1.449 & 2.401 & 0.991 & 1.449 & 0.383 & 0.958 \\
+MLP ($\Delta$) & 1.450 & 2.388 & 0.991 & 1.450 & 0.390 & 1.009 \\
+Drift & 1.483 & 2.547 & 0.989 & 1.483 & 0.306 & \textbf{0.853} \\
+Ridge & 1.487 & 2.442 & 0.990 & 1.487 & 0.362 & 0.928 \\
+XGBoost ($\Delta$) & 1.490 & 2.417 & 0.990 & 1.490 & 0.375 & 0.948 \\
+Ridge ($\Delta$) & 1.526 & 2.533 & 0.990 & 1.526 & 0.313 & 1.044 \\
+AR(1) & 1.543 & 2.547 & 0.989 & 1.543 & 0.306 & 1.036 \\
+LightGBM ($\Delta$) & 1.655 & 2.541 & 0.989 & 1.655 & 0.309 & 1.114 \\
+Historical trend & 1.714 & 2.809 & 0.987 & 1.714 & 0.155 & 0.954 \\
+Random Forest & 1.861 & 2.807 & 0.987 & 1.861 & 0.157 & 1.194 \\
+LightGBM & 1.919 & 2.775 & 0.987 & 1.919 & 0.176 & 1.203 \\
+Persistence & 2.047 & 3.057 & 0.985 & 2.047 & 0.000 & 1.111 \\
+LSTM & 2.066 & 2.904 & 0.986 & 2.066 & 0.098 & 1.247 \\
+XGBoost & 2.145 & 3.003 & 0.985 & 2.145 & 0.035 & 1.446 \\
+MLP & 2.425 & 3.250 & 0.983 & 2.425 & -0.130 & 1.728 \\
+\bottomrule
+\end{tabular}
+\end{table}

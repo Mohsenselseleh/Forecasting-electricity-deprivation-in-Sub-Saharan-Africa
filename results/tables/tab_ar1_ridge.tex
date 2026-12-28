@@ -1,0 +1,14 @@
+\begin{table}[t]
+\centering\small
+\caption{AR(1) vs Ridge: difference in mean loss with 95\\% country-block bootstrap CI (5{,}000 draws).}\label{tab:sig}
+\begin{tabular}{lrrrrr}
+\toprule
+sample & loss & AR(1)$-$Ridge & 95\% CI & $p$ (boot) & $p$ (Wilcoxon) \\
+\midrule
+test 2021-2024 (fixed origin) & abs & +0.0562 & [-0.026, +0.139] & 0.185 & 0.105 \\
+test 2021-2024 (fixed origin) & sq & +0.5279 & [+0.106, +1.037] & 0.026 & 0.008 \\
+backtest 2010-2024 (rolling) & abs & -0.0098 & [-0.081, +0.060] & 0.786 & 0.559 \\
+backtest 2010-2024 (rolling) & sq & +0.0489 & [-0.196, +0.334] & 0.717 & 0.875 \\
+\bottomrule
+\end{tabular}
+\end{table}

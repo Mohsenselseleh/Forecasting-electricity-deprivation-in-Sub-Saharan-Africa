@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Empirical coverage and mean width (pp) of nominal 90\\% intervals, 2021--2024.}\label{tab:conf}
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+method & AR(1) coverage & Drift coverage & Persistence coverage & Ridge coverage & Ridge ($\Delta$) coverage & AR(1) width & Drift width & Persistence width & Ridge width & Ridge ($\Delta$) width \\
+\midrule
+aci-normalised & 0.906 & 0.875 & 0.849 & 0.901 & 0.906 & 9.49 & 7.35 & 7.44 & 8.23 & 9.08 \\
+mondrian-normalised & 0.911 & 0.896 & 0.844 & 0.917 & 0.917 & 10.43 & 8.47 & 8.68 & 9.08 & 10.16 \\
+rolling-5y-normalised & 0.911 & 0.911 & 0.865 & 0.911 & 0.911 & 9.95 & 8.35 & 8.39 & 9.26 & 9.77 \\
+rolling-normalised & 0.917 & 0.932 & 0.927 & 0.927 & 0.922 & 11.44 & 11.00 & 11.06 & 11.20 & 11.70 \\
+split & 0.922 & 0.964 & 0.943 & 0.932 & 0.932 & 8.38 & 12.01 & 10.35 & 8.86 & 8.82 \\
+split-normalised & 0.932 & 0.927 & 0.875 & 0.932 & 0.922 & 12.37 & 9.83 & 8.74 & 11.43 & 12.22 \\
+\bottomrule
+\end{tabular}
+\end{table}

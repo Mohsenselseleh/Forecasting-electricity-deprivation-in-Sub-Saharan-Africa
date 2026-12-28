@@ -1,0 +1,57 @@
+model,method,feature,importance
+XGBoost,mean |TreeSHAP| (test),lag_deprivation,21.575326919555664
+XGBoost,mean |TreeSHAP| (test),lag_gdp_pc,1.16603422164917
+XGBoost,mean |TreeSHAP| (test),lag_unemployment,0.18141211569309235
+XGBoost,mean |TreeSHAP| (test),lag_internet,0.7731950879096985
+XGBoost,mean |TreeSHAP| (test),lag_rural_share,0.26846417784690857
+XGBoost,mean |TreeSHAP| (test),lag_population,0.2680142819881439
+XGBoost,mean |TreeSHAP| (test),lag_inflation,0.24637550115585327
+XGBoost,mean |TreeSHAP| (test),lag_renewable_share,0.6837930083274841
+XGBoost,mean |TreeSHAP| (test),lag_life_expectancy,0.5105359554290771
+XGBoost,mean |TreeSHAP| (test),lag_child_mortality,0.26745375990867615
+XGBoost,mean |TreeSHAP| (test),lag_water,1.4137202501296997
+XGBoost,mean |TreeSHAP| (test),lag_sanitation,0.5572163462638855
+XGBoost,mean |TreeSHAP| (test),lag_mobile,0.511228084564209
+XGBoost,mean |TreeSHAP| (test),lag_pop_growth,0.14943818747997284
+XGBoost (Δ),mean |TreeSHAP| (test),lag_deprivation,0.6297879219055176
+XGBoost (Δ),mean |TreeSHAP| (test),lag_gdp_pc,0.10343766212463379
+XGBoost (Δ),mean |TreeSHAP| (test),lag_unemployment,0.1552801877260208
+XGBoost (Δ),mean |TreeSHAP| (test),lag_internet,0.2908937931060791
+XGBoost (Δ),mean |TreeSHAP| (test),lag_rural_share,0.11063870042562485
+XGBoost (Δ),mean |TreeSHAP| (test),lag_population,0.12088999152183533
+XGBoost (Δ),mean |TreeSHAP| (test),lag_inflation,0.06976091116666794
+XGBoost (Δ),mean |TreeSHAP| (test),lag_renewable_share,0.1430155485868454
+XGBoost (Δ),mean |TreeSHAP| (test),lag_life_expectancy,0.15484412014484406
+XGBoost (Δ),mean |TreeSHAP| (test),lag_child_mortality,0.16402925550937653
+XGBoost (Δ),mean |TreeSHAP| (test),lag_water,0.09290909767150879
+XGBoost (Δ),mean |TreeSHAP| (test),lag_sanitation,0.080067940056324
+XGBoost (Δ),mean |TreeSHAP| (test),lag_mobile,0.19275148212909698
+XGBoost (Δ),mean |TreeSHAP| (test),lag_pop_growth,0.17476898431777954
+Ridge,standardised coefficient,lag_deprivation,25.152344418926102
+Ridge,standardised coefficient,lag_gdp_pc,0.26408843612356425
+Ridge,standardised coefficient,lag_unemployment,-0.22168557979127604
+Ridge,standardised coefficient,lag_internet,0.0755243444935919
+Ridge,standardised coefficient,lag_rural_share,0.08557156991403671
+Ridge,standardised coefficient,lag_population,-0.07522802027126435
+Ridge,standardised coefficient,lag_inflation,0.0489199121301257
+Ridge,standardised coefficient,lag_renewable_share,-0.07825507063566353
+Ridge,standardised coefficient,lag_life_expectancy,-0.18583072329101183
+Ridge,standardised coefficient,lag_child_mortality,0.18564871183134068
+Ridge,standardised coefficient,lag_water,-0.05238243424279931
+Ridge,standardised coefficient,lag_sanitation,-0.1387279117689365
+Ridge,standardised coefficient,lag_mobile,-0.25283103059372986
+Ridge,standardised coefficient,lag_pop_growth,0.1697528293799986
+Ridge (Δ),standardised coefficient,lag_deprivation,-0.0011295871080649418
+Ridge (Δ),standardised coefficient,lag_gdp_pc,0.0019502495898149838
+Ridge (Δ),standardised coefficient,lag_unemployment,-0.0013272754023431696
+Ridge (Δ),standardised coefficient,lag_internet,-0.0003749384435786787
+Ridge (Δ),standardised coefficient,lag_rural_share,-0.00020866334434317696
+Ridge (Δ),standardised coefficient,lag_population,-1.4837696007415063e-05
+Ridge (Δ),standardised coefficient,lag_inflation,0.00044594402712487075
+Ridge (Δ),standardised coefficient,lag_renewable_share,-0.0008045762683610732
+Ridge (Δ),standardised coefficient,lag_life_expectancy,-0.0008661363143804307
+Ridge (Δ),standardised coefficient,lag_child_mortality,0.0017995821317981083
+Ridge (Δ),standardised coefficient,lag_water,-0.00013722448114310425
+Ridge (Δ),standardised coefficient,lag_sanitation,0.00026416230887899055
+Ridge (Δ),standardised coefficient,lag_mobile,-0.0014864047268446467
+Ridge (Δ),standardised coefficient,lag_pop_growth,0.0011266366277332231

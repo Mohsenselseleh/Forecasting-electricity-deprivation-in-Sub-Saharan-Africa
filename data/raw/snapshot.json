@@ -1,0 +1,27 @@
+{
+  "source": "World Bank World Development Indicators, v2 API",
+  "retrieved_utc": "2026-12-14T19:03:42+00:00",
+  "region": "SSF",
+  "years": [
+    2000,
+    2024
+  ],
+  "indicators": {
+    "EG.ELC.ACCS.ZS": "access",
+    "NY.GDP.PCAP.KD": "gdp_pc",
+    "SL.UEM.TOTL.ZS": "unemployment",
+    "IT.NET.USER.ZS": "internet",
+    "SP.RUR.TOTL.ZS": "rural_share",
+    "SP.POP.TOTL": "population",
+    "FP.CPI.TOTL.ZG": "inflation",
+    "EG.FEC.RNEW.ZS": "renewable_share",
+    "SP.DYN.LE00.IN": "life_expectancy",
+    "SH.DYN.MORT": "child_mortality",
+    "SH.H2O.BASW.ZS": "water",
+    "SH.STA.BASS.ZS": "sanitation",
+    "IT.CEL.SETS.P2": "mobile",
+    "SP.POP.GROW": "pop_growth",
+    "SI.POV.DDAY": "poverty"
+  },
+  "n_countries": 48
+}

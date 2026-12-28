@@ -1,0 +1,605 @@
+{
+  "data": {
+    "n_countries": 48,
+    "panel_rows": 1200,
+    "observed_target": 1184,
+    "target_mean": 59.21,
+    "target_sd": 26.44,
+    "supervised_rows": 1136,
+    "split_rows": {
+      "train": 800,
+      "test": 192,
+      "val": 144
+    },
+    "features": [
+      "lag_deprivation",
+      "lag_gdp_pc",
+      "lag_unemployment",
+      "lag_internet",
+      "lag_rural_share",
+      "lag_population",
+      "lag_inflation",
+      "lag_renewable_share",
+      "lag_life_expectancy",
+      "lag_child_mortality",
+      "lag_water",
+      "lag_sanitation",
+      "lag_mobile",
+      "lag_pop_growth"
+    ],
+    "missingness": {
+      "gdp_pc": 0.025,
+      "unemployment": 0.0233,
+      "internet": 0.0425,
+      "rural_share": 0.0,
+      "population": 0.0,
+      "inflation": 0.0908,
+      "renewable_share": 0.1108,
+      "life_expectancy": 0.0,
+      "child_mortality": 0.0,
+      "water": 0.0242,
+      "sanitation": 0.0258,
+      "mobile": 0.0325,
+      "pop_growth": 0.0008,
+      "poverty": 0.8517
+    },
+    "snapshot": {
+      "source": "World Bank World Development Indicators, v2 API",
+      "retrieved_utc": "2026-12-14T19:03:42+00:00",
+      "region": "SSF",
+      "years": [
+        2000,
+        2024
+      ],
+      "indicators": {
+        "EG.ELC.ACCS.ZS": "access",
+        "NY.GDP.PCAP.KD": "gdp_pc",
+        "SL.UEM.TOTL.ZS": "unemployment",
+        "IT.NET.USER.ZS": "internet",
+        "SP.RUR.TOTL.ZS": "rural_share",
+        "SP.POP.TOTL": "population",
+        "FP.CPI.TOTL.ZG": "inflation",
+        "EG.FEC.RNEW.ZS": "renewable_share",
+        "SP.DYN.LE00.IN": "life_expectancy",
+        "SH.DYN.MORT": "child_mortality",
+        "SH.H2O.BASW.ZS": "water",
+        "SH.STA.BASS.ZS": "sanitation",
+        "IT.CEL.SETS.P2": "mobile",
+        "SP.POP.GROW": "pop_growth",
+        "SI.POV.DDAY": "poverty"
+      },
+      "n_countries": 48
+    }
+  },
+  "main_best": "Random Forest (\u0394)",
+  "main_table": [
+    {
+      "model": "Random Forest (\u0394)",
+      "family": "ml",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.4227,
+      "RMSE": 2.35,
+      "R2": 0.991,
+      "Bias": 0.1525,
+      "MAE_change": 1.4227,
+      "R2_change": 0.4091,
+      "DirAcc": 0.8333,
+      "MASE": 0.938
+    },
+    {
+      "model": "LSTM (\u0394)",
+      "family": "neural",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.4487,
+      "RMSE": 2.4014,
+      "R2": 0.9906,
+      "Bias": 0.1765,
+      "MAE_change": 1.4487,
+      "R2_change": 0.3829,
+      "DirAcc": 0.8281,
+      "MASE": 0.958
+    },
+    {
+      "model": "MLP (\u0394)",
+      "family": "neural",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.4502,
+      "RMSE": 2.3875,
+      "R2": 0.9907,
+      "Bias": -0.0052,
+      "MAE_change": 1.4502,
+      "R2_change": 0.39,
+      "DirAcc": 0.849,
+      "MASE": 1.009
+    },
+    {
+      "model": "Drift",
+      "family": "baseline",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.4827,
+      "RMSE": 2.5465,
+      "R2": 0.9894,
+      "Bias": 0.2369,
+      "MAE_change": 1.4827,
+      "R2_change": 0.3061,
+      "DirAcc": 0.8385,
+      "MASE": 0.853
+    },
+    {
+      "model": "Ridge",
+      "family": "statistical",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.4871,
+      "RMSE": 2.4415,
+      "R2": 0.9903,
+      "Bias": 0.2995,
+      "MAE_change": 1.4871,
+      "R2_change": 0.3621,
+      "DirAcc": 0.8333,
+      "MASE": 0.9277
+    },
+    {
+      "model": "XGBoost (\u0394)",
+      "family": "ml",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.4903,
+      "RMSE": 2.4174,
+      "R2": 0.9905,
+      "Bias": 0.1464,
+      "MAE_change": 1.4903,
+      "R2_change": 0.3747,
+      "DirAcc": 0.849,
+      "MASE": 0.9479
+    },
+    {
+      "model": "Ridge (\u0394)",
+      "family": "statistical",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.526,
+      "RMSE": 2.5332,
+      "R2": 0.9895,
+      "Bias": 0.5277,
+      "MAE_change": 1.526,
+      "R2_change": 0.3133,
+      "DirAcc": 0.849,
+      "MASE": 1.0436
+    },
+    {
+      "model": "AR(1)",
+      "family": "statistical",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.5432,
+      "RMSE": 2.5474,
+      "R2": 0.9894,
+      "Bias": 0.5941,
+      "MAE_change": 1.5432,
+      "R2_change": 0.3056,
+      "DirAcc": 0.849,
+      "MASE": 1.036
+    },
+    {
+      "model": "LightGBM (\u0394)",
+      "family": "ml",
+      "target": "change",
+      "n": 192,
+      "MAE": 1.655,
+      "RMSE": 2.5408,
+      "R2": 0.9895,
+      "Bias": 0.0753,
+      "MAE_change": 1.655,
+      "R2_change": 0.3092,
+      "DirAcc": 0.8542,
+      "MASE": 1.1136
+    },
+    {
+      "model": "Historical trend",
+      "family": "baseline",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.7138,
+      "RMSE": 2.8093,
+      "R2": 0.9871,
+      "Bias": 0.3233,
+      "MAE_change": 1.7138,
+      "R2_change": 0.1555,
+      "DirAcc": 0.7708,
+      "MASE": 0.9536
+    },
+    {
+      "model": "Random Forest",
+      "family": "ml",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.8613,
+      "RMSE": 2.807,
+      "R2": 0.9871,
+      "Bias": 0.568,
+      "MAE_change": 1.8613,
+      "R2_change": 0.1569,
+      "DirAcc": 0.7448,
+      "MASE": 1.1936
+    },
+    {
+      "model": "LightGBM",
+      "family": "ml",
+      "target": "level",
+      "n": 192,
+      "MAE": 1.9194,
+      "RMSE": 2.7754,
+      "R2": 0.9874,
+      "Bias": 0.3912,
+      "MAE_change": 1.9194,
+      "R2_change": 0.1757,
+      "DirAcc": 0.7083,
+      "MASE": 1.2032
+    },
+    {
+      "model": "Persistence",
+      "family": "baseline",
+      "target": "level",
+      "n": 192,
+      "MAE": 2.0474,
+      "RMSE": 3.057,
+      "R2": 0.9847,
+      "Bias": 1.7589,
+      "MAE_change": 2.0474,
+      "R2_change": 0.0,
+      "DirAcc": 0.0625,
+      "MASE": 1.1113
+    },
+    {
+      "model": "LSTM",
+      "family": "neural",
+      "target": "level",
+      "n": 192,
+      "MAE": 2.0658,
+      "RMSE": 2.904,
+      "R2": 0.9862,
+      "Bias": 0.1075,
+      "MAE_change": 2.0658,
+      "R2_change": 0.0976,
+      "DirAcc": 0.7031,
+      "MASE": 1.2473
+    },
+    {
+      "model": "XGBoost",
+      "family": "ml",
+      "target": "level",
+      "n": 192,
+      "MAE": 2.145,
+      "RMSE": 3.003,
+      "R2": 0.9853,
+      "Bias": 0.5586,
+      "MAE_change": 2.145,
+      "R2_change": 0.035,
+      "DirAcc": 0.6458,
+      "MASE": 1.4459
+    },
+    {
+      "model": "MLP",
+      "family": "neural",
+      "target": "level",
+      "n": 192,
+      "MAE": 2.4249,
+      "RMSE": 3.2502,
+      "R2": 0.9827,
+      "Bias": -0.2657,
+      "MAE_change": 2.4249,
+      "R2_change": -0.1305,
+      "DirAcc": 0.7448,
+      "MASE": 1.7281
+    }
+  ],
+  "ar1_vs_ridge": [
+    {
+      "a": "AR(1)",
+      "b": "Ridge",
+      "loss": "abs",
+      "diff": 0.05616,
+      "ci_lo": -0.02596,
+      "ci_hi": 0.13948,
+      "p_boot": 0.1854,
+      "p_wilcoxon": 0.10543,
+      "t_cluster": 1.33559,
+      "p_cluster": 0.18812,
+      "countries_a_better": 17,
+      "countries": 48,
+      "sample": "test 2021-2024 (fixed origin)",
+      "vs_best": false,
+      "p_holm": NaN
+    },
+    {
+      "a": "AR(1)",
+      "b": "Ridge",
+      "loss": "sq",
+      "diff": 0.52795,
+      "ci_lo": 0.10562,
+      "ci_hi": 1.03663,
+      "p_boot": 0.0264,
+      "p_wilcoxon": 0.00841,
+      "t_cluster": 2.1959,
+      "p_cluster": 0.03307,
+      "countries_a_better": 14,
+      "countries": 48,
+      "sample": "test 2021-2024 (fixed origin)",
+      "vs_best": false,
+      "p_holm": NaN
+    },
+    {
+      "a": "AR(1)",
+      "b": "Ridge",
+      "loss": "abs",
+      "diff": -0.00984,
+      "ci_lo": -0.08117,
+      "ci_hi": 0.05987,
+      "p_boot": 0.7858,
+      "p_wilcoxon": 0.55863,
+      "t_cluster": -0.2773,
+      "p_cluster": 0.78277,
+      "countries_a_better": 25,
+      "countries": 48,
+      "sample": "backtest 2010-2024 (rolling)",
+      "vs_best": false,
+      "p_holm": NaN
+    },
+    {
+      "a": "AR(1)",
+      "b": "Ridge",
+      "loss": "sq",
+      "diff": 0.0489,
+      "ci_lo": -0.19605,
+      "ci_hi": 0.33426,
+      "p_boot": 0.7174,
+      "p_wilcoxon": 0.87485,
+      "t_cluster": 0.36452,
+      "p_cluster": 0.7171,
+      "countries_a_better": 27,
+      "countries": 48,
+      "sample": "backtest 2010-2024 (rolling)",
+      "vs_best": false,
+      "p_holm": NaN
+    }
+  ],
+  "horizon_mae_avg": {
+    "Ridge (\u0394)": 3.3914,
+    "AR(1)": 3.4554,
+    "Ridge": 3.4941,
+    "Drift": 3.5116,
+    "XGBoost (\u0394)": 3.6337,
+    "Historical trend": 3.6827,
+    "LightGBM (\u0394)": 4.1023,
+    "Persistence": 5.3295
+  },
+  "projection_model": "Ridge (\u0394)",
+  "projection_2030_top10": [
+    {
+      "iso3": "SSD",
+      "country": "South Sudan",
+      "pred": 86.47,
+      "lo90": 79.75,
+      "hi90": 93.18,
+      "people_pred": 12133290.77
+    },
+    {
+      "iso3": "TCD",
+      "country": "Chad",
+      "pred": 78.46,
+      "lo90": 71.16,
+      "hi90": 85.76,
+      "people_pred": 20061007.24
+    },
+    {
+      "iso3": "MWI",
+      "country": "Malawi",
+      "pred": 76.21,
+      "lo90": 69.2,
+      "hi90": 83.22,
+      "people_pred": 19238744.26
+    },
+    {
+      "iso3": "CAF",
+      "country": "Central African Republic",
+      "pred": 73.65,
+      "lo90": 67.96,
+      "hi90": 79.34,
+      "people_pred": 4293800.67
+    },
+    {
+      "iso3": "BDI",
+      "country": "Burundi",
+      "pred": 71.73,
+      "lo90": 54.65,
+      "hi90": 88.81,
+      "people_pred": 11843396.5
+    },
+    {
+      "iso3": "NER",
+      "country": "Niger",
+      "pred": 70.55,
+      "lo90": 66.17,
+      "hi90": 74.93,
+      "people_pred": 23140918.83
+    },
+    {
+      "iso3": "COD",
+      "country": "Congo, Dem. Rep.",
+      "pred": 69.34,
+      "lo90": 64.38,
+      "hi90": 74.3,
+      "people_pred": 91732249.56
+    },
+    {
+      "iso3": "BFA",
+      "country": "Burkina Faso",
+      "pred": 57.81,
+      "lo90": 33.87,
+      "hi90": 81.75,
+      "people_pred": 15629275.26
+    },
+    {
+      "iso3": "LBR",
+      "country": "Liberia",
+      "pred": 56.94,
+      "lo90": 39.71,
+      "hi90": 74.16,
+      "people_pred": 3628305.67
+    },
+    {
+      "iso3": "MOZ",
+      "country": "Mozambique",
+      "pred": 54.93,
+      "lo90": 44.42,
+      "hi90": 65.44,
+      "people_pred": 22646262.88
+    }
+  ],
+  "projection_aggregates": [
+    {
+      "year": 2025,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 40.46,
+      "pop_weighted": 43.606,
+      "people_without_m": 576.579,
+      "people_lo90_m": 505.285,
+      "people_hi90_m": 647.904,
+      "population_m": 1322.254
+    },
+    {
+      "year": 2026,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 39.177,
+      "pop_weighted": 42.322,
+      "people_without_m": 573.645,
+      "people_lo90_m": 486.081,
+      "people_hi90_m": 663.754,
+      "population_m": 1355.42
+    },
+    {
+      "year": 2027,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 37.899,
+      "pop_weighted": 41.039,
+      "people_without_m": 570.219,
+      "people_lo90_m": 469.995,
+      "people_hi90_m": 676.676,
+      "population_m": 1389.459
+    },
+    {
+      "year": 2028,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 36.632,
+      "pop_weighted": 39.757,
+      "people_without_m": 566.29,
+      "people_lo90_m": 446.425,
+      "people_hi90_m": 698.095,
+      "population_m": 1424.394
+    },
+    {
+      "year": 2029,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 35.383,
+      "pop_weighted": 38.476,
+      "people_without_m": 561.842,
+      "people_lo90_m": 414.3,
+      "people_hi90_m": 728.789,
+      "population_m": 1460.249
+    },
+    {
+      "year": 2030,
+      "model": "Ridge (\u0394)",
+      "unweighted_mean": 34.135,
+      "pop_weighted": 37.197,
+      "people_without_m": 556.862,
+      "people_lo90_m": 379.516,
+      "people_hi90_m": 762.301,
+      "population_m": 1497.049
+    }
+  ],
+  "history_2024": [
+    {
+      "year": 2024,
+      "unweighted_mean": 41.767,
+      "pop_weighted": 44.89,
+      "people_without_m": 579.048,
+      "n_countries": 48.0
+    }
+  ],
+  "equity_gap_low_income": {
+    "model": "Random Forest (\u0394)",
+    "gap": 0.0122,
+    "ci95": [
+      -0.5984,
+      0.6223
+    ],
+    "n_low": 21,
+    "n_other": 27
+  },
+  "params": {
+    "Ridge": {
+      "alpha": 0.0001
+    },
+    "Ridge (\u0394)": {
+      "alpha": 100000.0
+    },
+    "Random Forest": {
+      "max_depth": 4,
+      "min_samples_leaf": 5
+    },
+    "Random Forest (\u0394)": {
+      "max_depth": null,
+      "min_samples_leaf": 10
+    },
+    "XGBoost": {
+      "max_depth": 2,
+      "learning_rate": 0.1,
+      "n_estimators": 300
+    },
+    "XGBoost (\u0394)": {
+      "max_depth": 2,
+      "learning_rate": 0.03,
+      "n_estimators": 300
+    },
+    "LightGBM": {
+      "num_leaves": 7,
+      "learning_rate": 0.03,
+      "n_estimators": 300
+    },
+    "LightGBM (\u0394)": {
+      "num_leaves": 7,
+      "learning_rate": 0.03,
+      "n_estimators": 300
+    },
+    "MLP": {
+      "hidden_layer_sizes": [
+        64,
+        32,
+        16
+      ],
+      "alpha": 0.1
+    },
+    "MLP (\u0394)": {
+      "hidden_layer_sizes": [
+        64,
+        32,
+        16
+      ],
+      "alpha": 0.01
+    },
+    "LSTM": {
+      "epochs": 150
+    },
+    "LSTM (\u0394)": {
+      "epochs": 5
+    }
+  },
+  "runtime_s": 1027.0,
+  "generated": "2026-12-14 14:44:09"
+}

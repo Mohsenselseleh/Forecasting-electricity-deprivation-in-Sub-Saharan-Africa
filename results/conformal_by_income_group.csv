@@ -1,0 +1,577 @@
+model,method,alpha,income_group,coverage,width,n
+AR(1),aci-normalised,0.05,High income,1.0,0.9097165593377323,4
+AR(1),aci-normalised,0.05,Low income,0.9642857142857143,15.47782525048157,84
+AR(1),aci-normalised,0.05,Lower middle income,0.9625,17.94057843370202,80
+AR(1),aci-normalised,0.05,Upper middle income,0.8333333333333334,7.6605452932632865,24
+AR(1),aci-normalised,0.1,High income,1.0,0.5638532000329403,4
+AR(1),aci-normalised,0.1,Low income,0.9047619047619048,9.652396741473352,84
+AR(1),aci-normalised,0.1,Lower middle income,0.9375,11.15897156159575,80
+AR(1),aci-normalised,0.1,Upper middle income,0.7916666666666666,4.857692408947254,24
+AR(1),aci-normalised,0.2,High income,1.0,0.3075502187543609,4
+AR(1),aci-normalised,0.2,Low income,0.7619047619047619,5.23533404306407,84
+AR(1),aci-normalised,0.2,Lower middle income,0.825,6.079008206702909,80
+AR(1),aci-normalised,0.2,Upper middle income,0.7083333333333334,2.6807082033916685,24
+AR(1),mondrian-normalised,0.05,High income,1.0,1.641793416726713,4
+AR(1),mondrian-normalised,0.05,Low income,0.9642857142857143,16.060547673742974,84
+AR(1),mondrian-normalised,0.05,Lower middle income,0.9625,20.171485926374167,80
+AR(1),mondrian-normalised,0.05,Upper middle income,0.9166666666666666,11.134438377031188,24
+AR(1),mondrian-normalised,0.1,High income,1.0,0.5,4
+AR(1),mondrian-normalised,0.1,Low income,0.9285714285714286,12.17335589125332,84
+AR(1),mondrian-normalised,0.1,Lower middle income,0.925,10.877313144090184,80
+AR(1),mondrian-normalised,0.1,Upper middle income,0.7916666666666666,4.475955472558144,24
+AR(1),mondrian-normalised,0.2,High income,1.0,0.2888106702994827,4
+AR(1),mondrian-normalised,0.2,Low income,0.8333333333333334,7.776059201152405,84
+AR(1),mondrian-normalised,0.2,Lower middle income,0.7625,5.235845539338202,80
+AR(1),mondrian-normalised,0.2,Upper middle income,0.7083333333333334,2.447281165264837,24
+AR(1),rolling-5y-normalised,0.05,High income,1.0,0.9329927578119992,4
+AR(1),rolling-5y-normalised,0.05,Low income,0.9642857142857143,15.87622210008561,84
+AR(1),rolling-5y-normalised,0.05,Lower middle income,0.9625,18.386953059913925,80
+AR(1),rolling-5y-normalised,0.05,Upper middle income,0.8333333333333334,7.847936230861421,24
+AR(1),rolling-5y-normalised,0.1,High income,1.0,0.590134807724123,4
+AR(1),rolling-5y-normalised,0.1,Low income,0.9166666666666666,10.136674157729962,84
+AR(1),rolling-5y-normalised,0.1,Lower middle income,0.9375,11.691102952701744,80
+AR(1),rolling-5y-normalised,0.1,Upper middle income,0.7916666666666666,5.081492119006264,24
+AR(1),rolling-5y-normalised,0.2,High income,1.0,0.3456910461854019,4
+AR(1),rolling-5y-normalised,0.2,Low income,0.7857142857142857,5.937925385597621,84
+AR(1),rolling-5y-normalised,0.2,Lower middle income,0.8625,6.857399339260307,80
+AR(1),rolling-5y-normalised,0.2,Upper middle income,0.75,3.0222626976363656,24
+AR(1),rolling-normalised,0.05,High income,1.0,0.9375439272628165,4
+AR(1),rolling-normalised,0.05,Low income,0.9642857142857143,15.959602813273941,84
+AR(1),rolling-normalised,0.05,Lower middle income,0.9625,18.477383351949786,80
+AR(1),rolling-normalised,0.05,Upper middle income,0.8333333333333334,7.883582701912473,24
+AR(1),rolling-normalised,0.1,High income,1.0,0.6825130584250997,4
+AR(1),rolling-normalised,0.1,Low income,0.9166666666666666,11.63764716281124,84
+AR(1),rolling-normalised,0.1,Lower middle income,0.95,13.463815661614897,80
+AR(1),rolling-normalised,0.1,Upper middle income,0.7916666666666666,5.813800086031883,24
+AR(1),rolling-normalised,0.2,High income,1.0,0.4493950998149299,4
+AR(1),rolling-normalised,0.2,Low income,0.8690476190476191,7.690241331052867,84
+AR(1),rolling-normalised,0.2,Lower middle income,0.9125,8.891880971383795,80
+AR(1),rolling-normalised,0.2,Upper middle income,0.75,3.8928786995244855,24
+AR(1),split,0.05,High income,1.0,7.431270819984441,4
+AR(1),split,0.05,Low income,0.9761904761904762,14.855000892366794,84
+AR(1),split,0.05,Lower middle income,0.9625,14.862541639968882,80
+AR(1),split,0.05,Upper middle income,1.0,12.690304100889072,24
+AR(1),split,0.1,High income,1.0,4.299420609526962,4
+AR(1),split,0.1,Low income,0.9166666666666666,8.598841219053924,84
+AR(1),split,0.1,Lower middle income,0.9,8.598841219053924,80
+AR(1),split,0.1,Upper middle income,1.0,7.604362599369156,24
+AR(1),split,0.2,High income,1.0,2.6869621035205427,4
+AR(1),split,0.2,Low income,0.8928571428571429,5.373924207041085,84
+AR(1),split,0.2,Lower middle income,0.825,5.373924207041085,80
+AR(1),split,0.2,Upper middle income,0.875,4.810303629327351,24
+AR(1),split-normalised,0.05,High income,1.0,0.9374687882702588,4
+AR(1),split-normalised,0.05,Low income,0.9642857142857143,15.958397258612003,84
+AR(1),split-normalised,0.05,Lower middle income,0.9625,18.475634879230263,80
+AR(1),split-normalised,0.05,Upper middle income,0.9166666666666666,7.914915951029125,24
+AR(1),split-normalised,0.1,High income,1.0,0.7388595796387833,4
+AR(1),split-normalised,0.1,Low income,0.9285714285714286,12.577501072822486,84
+AR(1),split-normalised,0.1,Lower middle income,0.9625,14.561444595521143,80
+AR(1),split-normalised,0.1,Upper middle income,0.8333333333333334,6.294770391110057,24
+AR(1),split-normalised,0.2,High income,1.0,0.40539653940568504,4
+AR(1),split-normalised,0.2,Low income,0.8571428571428571,6.901007376511632,84
+AR(1),split-normalised,0.2,Lower middle income,0.9125,7.989554998607241,80
+AR(1),split-normalised,0.2,Upper middle income,0.75,3.527639758053354,24
+Drift,aci-normalised,0.05,High income,1.0,0.6885765677095743,4
+Drift,aci-normalised,0.05,Low income,0.9285714285714286,11.740004431681589,84
+Drift,aci-normalised,0.05,Lower middle income,0.9625,13.615118309418923,80
+Drift,aci-normalised,0.05,Upper middle income,0.9166666666666666,5.849060619281878,24
+Drift,aci-normalised,0.1,High income,1.0,0.4390397464202739,4
+Drift,aci-normalised,0.1,Low income,0.8571428571428571,7.455900325032192,84
+Drift,aci-normalised,0.1,Lower middle income,0.8875,8.6621669891464,80
+Drift,aci-normalised,0.1,Upper middle income,0.875,3.7792985791190894,24
+Drift,aci-normalised,0.2,High income,1.0,0.2610161527804757,4
+Drift,aci-normalised,0.2,Low income,0.8095238095238095,4.406222549634007,84
+Drift,aci-normalised,0.2,Lower middle income,0.7,5.140710738528446,80
+Drift,aci-normalised,0.2,Upper middle income,0.75,2.2559076992323512,24
+Drift,mondrian-normalised,0.05,High income,1.0,2.088709677419359,4
+Drift,mondrian-normalised,0.05,Low income,0.9285714285714286,13.276607142857141,84
+Drift,mondrian-normalised,0.05,Lower middle income,0.95,15.263636808755802,80
+Drift,mondrian-normalised,0.05,Upper middle income,0.9583333333333334,11.66679531490017,24
+Drift,mondrian-normalised,0.1,High income,1.0,0.7617187500000021,4
+Drift,mondrian-normalised,0.1,Low income,0.8809523809523809,9.88241235184028,84
+Drift,mondrian-normalised,0.1,Lower middle income,0.9,8.315552494996368,80
+Drift,mondrian-normalised,0.1,Upper middle income,0.9166666666666666,5.324252951009837,24
+Drift,mondrian-normalised,0.2,High income,1.0,0.22131147540983484,4
+Drift,mondrian-normalised,0.2,Low income,0.8571428571428571,6.831428571428592,84
+Drift,mondrian-normalised,0.2,Lower middle income,0.7125,4.74487877480586,80
+Drift,mondrian-normalised,0.2,Upper middle income,0.7083333333333334,1.9814639056657948,24
+Drift,rolling-5y-normalised,0.05,High income,1.0,0.7231551840594392,4
+Drift,rolling-5y-normalised,0.05,Low income,0.9285714285714286,12.434911403805017,84
+Drift,rolling-5y-normalised,0.05,Lower middle income,0.9375,14.32657151300236,80
+Drift,rolling-5y-normalised,0.05,Upper middle income,0.9583333333333334,6.15286934312732,24
+Drift,rolling-5y-normalised,0.1,High income,1.0,0.49497876051958106,4
+Drift,rolling-5y-normalised,0.1,Low income,0.8928571428571429,8.498905271565857,84
+Drift,rolling-5y-normalised,0.1,Lower middle income,0.9375,9.807275491828019,80
+Drift,rolling-5y-normalised,0.1,Upper middle income,0.875,4.275167385837972,24
+Drift,rolling-5y-normalised,0.2,High income,1.0,0.30900900931114744,4
+Drift,rolling-5y-normalised,0.2,Low income,0.8214285714285714,5.304495169566693,84
+Drift,rolling-5y-normalised,0.2,Lower middle income,0.825,6.12488072923246,80
+Drift,rolling-5y-normalised,0.2,Upper middle income,0.8333333333333334,2.6984118798578263,24
+Drift,rolling-normalised,0.05,High income,1.0,0.8231534090909096,4
+Drift,rolling-normalised,0.05,Low income,0.9404761904761905,14.026931818181826,84
+Drift,rolling-normalised,0.05,Lower middle income,0.9625,16.238306818181833,80
+Drift,rolling-normalised,0.05,Upper middle income,0.9583333333333334,6.935364583333335,24
+Drift,rolling-normalised,0.1,High income,1.0,0.6552134628662898,4
+Drift,rolling-normalised,0.1,Low income,0.9166666666666666,11.187858292739651,84
+Drift,rolling-normalised,0.1,Lower middle income,0.95,12.94426497792006,80
+Drift,rolling-normalised,0.1,Upper middle income,0.9166666666666666,5.573618237394456,24
+Drift,rolling-normalised,0.2,High income,1.0,0.41192333436309625,4
+Drift,rolling-normalised,0.2,Low income,0.8690476190476191,7.0286206609098585,84
+Drift,rolling-normalised,0.2,Lower middle income,0.875,8.1329257542993,80
+Drift,rolling-normalised,0.2,Upper middle income,0.8333333333333334,3.564693152953717,24
+Drift,split,0.05,High income,1.0,7.759999999999991,4
+Drift,split,0.05,Low income,0.9642857142857143,15.489761904761886,84
+Drift,split,0.05,Lower middle income,0.975,15.519999999999982,80
+Drift,split,0.05,Upper middle income,1.0,13.104999999999988,24
+Drift,split,0.1,High income,1.0,6.179999999999993,4
+Drift,split,0.1,Low income,0.9642857142857143,12.348571428571415,84
+Drift,split,0.1,Lower middle income,0.95,12.359999999999985,80
+Drift,split,0.1,Upper middle income,1.0,10.615833333333322,24
+Drift,split,0.2,High income,1.0,3.1399999999999864,4
+Drift,split,0.2,Low income,0.9047619047619048,6.279999999999973,84
+Drift,split,0.2,Lower middle income,0.7875,6.279999999999973,80
+Drift,split,0.2,Upper middle income,0.9583333333333334,5.5741666666666445,24
+Drift,split-normalised,0.05,High income,1.0,0.8083333333333313,4
+Drift,split-normalised,0.05,Low income,0.9404761904761905,13.760142857142823,84
+Drift,split-normalised,0.05,Lower middle income,0.9625,15.930633333333295,80
+Drift,split-normalised,0.05,Upper middle income,0.9583333333333334,6.812736111111093,24
+Drift,split-normalised,0.1,High income,1.0,0.5873015873015863,4
+Drift,split-normalised,0.1,Low income,0.9166666666666666,9.997551020408144,84
+Drift,split-normalised,0.1,Lower middle income,0.9375,11.574539682539664,80
+Drift,split-normalised,0.1,Upper middle income,0.9166666666666666,5.007275132275124,24
+Drift,split-normalised,0.2,High income,1.0,0.3487261146496825,4
+Drift,split-normalised,0.2,Low income,0.8333333333333334,5.936314831665166,84
+Drift,split-normalised,0.2,Lower middle income,0.8625,6.872694267515944,80
+Drift,split-normalised,0.2,Upper middle income,0.8333333333333334,3.02056528662421,24
+LSTM (Δ),aci-normalised,0.05,High income,1.0,0.8795214970172621,4
+LSTM (Δ),aci-normalised,0.05,Low income,0.9285714285714286,12.068085677962255,84
+LSTM (Δ),aci-normalised,0.05,Lower middle income,0.9625,14.013907277523481,80
+LSTM (Δ),aci-normalised,0.05,Upper middle income,0.875,6.0449488272466505,24
+LSTM (Δ),aci-normalised,0.1,High income,1.0,0.6522906123839369,4
+LSTM (Δ),aci-normalised,0.1,Low income,0.8809523809523809,8.25305380270909,84
+LSTM (Δ),aci-normalised,0.1,Lower middle income,0.925,9.561685208956536,80
+LSTM (Δ),aci-normalised,0.1,Upper middle income,0.7916666666666666,4.17634076204372,24
+LSTM (Δ),aci-normalised,0.2,High income,1.0,0.45843151632477397,4
+LSTM (Δ),aci-normalised,0.2,Low income,0.7738095238095238,4.9157703006327855,84
+LSTM (Δ),aci-normalised,0.2,Lower middle income,0.8,5.712178079535006,80
+LSTM (Δ),aci-normalised,0.2,Upper middle income,0.75,2.5198550946455502,24
+LSTM (Δ),mondrian-normalised,0.05,High income,1.0,2.0818684850969653,4
+LSTM (Δ),mondrian-normalised,0.05,Low income,0.9285714285714286,13.372780500300708,84
+LSTM (Δ),mondrian-normalised,0.05,Lower middle income,0.95,14.396896395776594,80
+LSTM (Δ),mondrian-normalised,0.05,Upper middle income,0.9166666666666666,10.894371701927605,24
+LSTM (Δ),mondrian-normalised,0.1,High income,1.0,0.8201622264459744,4
+LSTM (Δ),mondrian-normalised,0.1,Low income,0.8928571428571429,10.140189278568572,84
+LSTM (Δ),mondrian-normalised,0.1,Lower middle income,0.925,7.660699040649805,80
+LSTM (Δ),mondrian-normalised,0.1,Upper middle income,0.75,4.240042231856868,24
+LSTM (Δ),mondrian-normalised,0.2,High income,1.0,0.6198559105396271,4
+LSTM (Δ),mondrian-normalised,0.2,Low income,0.8452380952380952,7.406378025246599,84
+LSTM (Δ),mondrian-normalised,0.2,Lower middle income,0.7875,5.542981395932311,80
+LSTM (Δ),mondrian-normalised,0.2,Upper middle income,0.75,2.854154487346955,24
+LSTM (Δ),rolling-5y-normalised,0.05,High income,1.0,0.9200861447937266,4
+LSTM (Δ),rolling-5y-normalised,0.05,Low income,0.9404761904761905,12.813599531657573,84
+LSTM (Δ),rolling-5y-normalised,0.05,Lower middle income,0.9625,14.819198939516138,80
+LSTM (Δ),rolling-5y-normalised,0.05,Upper middle income,0.9583333333333334,6.380021987170824,24
+LSTM (Δ),rolling-5y-normalised,0.1,High income,1.0,0.7035315561721003,4
+LSTM (Δ),rolling-5y-normalised,0.1,Low income,0.8928571428571429,9.15590539819768,84
+LSTM (Δ),rolling-5y-normalised,0.1,Lower middle income,0.9375,10.570999654558028,80
+LSTM (Δ),rolling-5y-normalised,0.1,Upper middle income,0.8333333333333334,4.615673879936224,24
+LSTM (Δ),rolling-5y-normalised,0.2,High income,1.0,0.5058938369499404,4
+LSTM (Δ),rolling-5y-normalised,0.2,Low income,0.7976190476190477,5.766500389662117,84
+LSTM (Δ),rolling-5y-normalised,0.2,Lower middle income,0.875,6.66102765334566,80
+LSTM (Δ),rolling-5y-normalised,0.2,Upper middle income,0.75,2.9472779513216474,24
+LSTM (Δ),rolling-normalised,0.05,High income,1.0,1.0616857529029047,4
+LSTM (Δ),rolling-normalised,0.05,Low income,0.9642857142857143,15.216354304515354,84
+LSTM (Δ),rolling-normalised,0.05,Lower middle income,0.975,17.606851796400353,80
+LSTM (Δ),rolling-normalised,0.05,Upper middle income,0.9583333333333334,7.517248409899061,24
+LSTM (Δ),rolling-normalised,0.1,High income,1.0,0.7813374795885658,4
+LSTM (Δ),rolling-normalised,0.1,Low income,0.8928571428571429,10.429289288964592,84
+LSTM (Δ),rolling-normalised,0.1,Lower middle income,0.95,12.072665977523105,80
+LSTM (Δ),rolling-normalised,0.1,Upper middle income,0.875,5.2386424062647965,24
+LSTM (Δ),rolling-normalised,0.2,High income,1.0,0.569456020188466,4
+LSTM (Δ),rolling-normalised,0.2,Low income,0.8333333333333334,6.834725782300223,84
+LSTM (Δ),rolling-normalised,0.2,Lower middle income,0.8875,7.908029738431115,80
+LSTM (Δ),rolling-normalised,0.2,Upper middle income,0.75,3.478042405975548,24
+LSTM (Δ),split,0.05,High income,1.0,7.531646734476098,4
+LSTM (Δ),split,0.05,Low income,0.9761904761904762,14.51786835392318,84
+LSTM (Δ),split,0.05,Lower middle income,0.9625,14.523095083236711,80
+LSTM (Δ),split,0.05,Upper middle income,1.0,12.490839089453234,24
+LSTM (Δ),split,0.1,High income,1.0,4.763287037611008,4
+LSTM (Δ),split,0.1,Low income,0.9285714285714286,8.98637568950653,84
+LSTM (Δ),split,0.1,Lower middle income,0.9125,8.98637568950653,80
+LSTM (Δ),split,0.1,Upper middle income,1.0,7.966982730229696,24
+LSTM (Δ),split,0.2,High income,1.0,3.08642192482948,4
+LSTM (Δ),split,0.2,Low income,0.9047619047619048,5.632645463943476,84
+LSTM (Δ),split,0.2,Lower middle income,0.85,5.632645463943476,80
+LSTM (Δ),split,0.2,Upper middle income,0.9166666666666666,5.068156723678108,24
+LSTM (Δ),split-normalised,0.05,High income,1.0,1.1505819144863754,4
+LSTM (Δ),split-normalised,0.05,Low income,0.9642857142857143,14.988331587038275,84
+LSTM (Δ),split-normalised,0.05,Lower middle income,0.9625,17.352553477857104,80
+LSTM (Δ),split-normalised,0.05,Upper middle income,0.9583333333333334,7.483196526612751,24
+LSTM (Δ),split-normalised,0.1,High income,1.0,0.871077319306712,4
+LSTM (Δ),split-normalised,0.1,Low income,0.8928571428571429,10.230364792522744,84
+LSTM (Δ),split-normalised,0.1,Lower middle income,0.95,11.844076916056293,80
+LSTM (Δ),split-normalised,0.1,Upper middle income,0.875,5.200109824986867,24
+LSTM (Δ),split-normalised,0.2,High income,1.0,0.6199154198169765,4
+LSTM (Δ),split-normalised,0.2,Low income,0.8095238095238095,5.954871657780335,84
+LSTM (Δ),split-normalised,0.2,Lower middle income,0.8875,6.894178200912589,80
+LSTM (Δ),split-normalised,0.2,Upper middle income,0.75,3.090291817128706,24
+LightGBM (Δ),aci-normalised,0.05,High income,1.0,0.8152724249563071,4
+LightGBM (Δ),aci-normalised,0.05,Low income,0.9285714285714286,13.869194996244723,84
+LightGBM (Δ),aci-normalised,0.05,Lower middle income,0.9625,16.077615245389744,80
+LightGBM (Δ),aci-normalised,0.05,Upper middle income,0.875,6.892016149130313,24
+LightGBM (Δ),aci-normalised,0.1,High income,1.0,0.5636317078882628,4
+LightGBM (Δ),aci-normalised,0.1,Low income,0.8809523809523809,9.641119680211867,84
+LightGBM (Δ),aci-normalised,0.1,Lower middle income,0.925,11.158815268011615,80
+LightGBM (Δ),aci-normalised,0.1,Upper middle income,0.7916666666666666,4.856618609950961,24
+LightGBM (Δ),aci-normalised,0.2,High income,1.0,0.33994784893054353,4
+LightGBM (Δ),aci-normalised,0.2,Low income,0.7619047619047619,5.805288694007966,84
+LightGBM (Δ),aci-normalised,0.2,Lower middle income,0.8375,6.733512961151961,80
+LightGBM (Δ),aci-normalised,0.2,Upper middle income,0.75,2.9716493507467714,24
+LightGBM (Δ),mondrian-normalised,0.05,High income,1.0,1.7422840978315803,4
+LightGBM (Δ),mondrian-normalised,0.05,Low income,0.9047619047619048,17.634820692427176,84
+LightGBM (Δ),mondrian-normalised,0.05,Lower middle income,0.9625,16.188901438496853,80
+LightGBM (Δ),mondrian-normalised,0.05,Upper middle income,0.9166666666666666,10.94800331505113,24
+LightGBM (Δ),mondrian-normalised,0.1,High income,1.0,0.5828494152521302,4
+LightGBM (Δ),mondrian-normalised,0.1,Low income,0.8690476190476191,11.023101561862385,84
+LightGBM (Δ),mondrian-normalised,0.1,Lower middle income,0.9375,9.214434506577799,80
+LightGBM (Δ),mondrian-normalised,0.1,Upper middle income,0.875,4.681917120215648,24
+LightGBM (Δ),mondrian-normalised,0.2,High income,1.0,0.27535837913613964,4
+LightGBM (Δ),mondrian-normalised,0.2,Low income,0.7857142857142857,8.41862237082177,84
+LightGBM (Δ),mondrian-normalised,0.2,Lower middle income,0.8125,5.300510097995616,80
+LightGBM (Δ),mondrian-normalised,0.2,Upper middle income,0.7916666666666666,2.428655203800408,24
+LightGBM (Δ),rolling-5y-normalised,0.05,High income,1.0,0.8758855382690773,4
+LightGBM (Δ),rolling-5y-normalised,0.05,Low income,0.9404761904761905,14.917953332260819,84
+LightGBM (Δ),rolling-5y-normalised,0.05,Lower middle income,0.9625,17.275274455012482,80
+LightGBM (Δ),rolling-5y-normalised,0.05,Upper middle income,0.875,7.391247218045225,24
+LightGBM (Δ),rolling-5y-normalised,0.1,High income,1.0,0.6894874149684214,4
+LightGBM (Δ),rolling-5y-normalised,0.1,Low income,0.8809523809523809,11.818543545268582,84
+LightGBM (Δ),rolling-5y-normalised,0.1,Lower middle income,0.95,13.638037801446492,80
+LightGBM (Δ),rolling-5y-normalised,0.1,Upper middle income,0.8333333333333334,5.887654959134852,24
+LightGBM (Δ),rolling-5y-normalised,0.2,High income,1.0,0.36580422491926384,4
+LightGBM (Δ),rolling-5y-normalised,0.2,Low income,0.7857142857142857,6.296132614718514,84
+LightGBM (Δ),rolling-5y-normalised,0.2,Lower middle income,0.875,7.268253565556492,80
+LightGBM (Δ),rolling-5y-normalised,0.2,Upper middle income,0.75,3.2088482321635468,24
+LightGBM (Δ),rolling-normalised,0.05,High income,1.0,0.99649625169494,4
+LightGBM (Δ),rolling-normalised,0.05,Low income,0.9523809523809523,16.98581889532295,84
+LightGBM (Δ),rolling-normalised,0.05,Lower middle income,0.9625,19.637383909636227,80
+LightGBM (Δ),rolling-normalised,0.05,Upper middle income,0.9166666666666666,8.352694951637808,24
+LightGBM (Δ),rolling-normalised,0.1,High income,1.0,0.7632518472925518,4
+LightGBM (Δ),rolling-normalised,0.1,Low income,0.9166666666666666,13.016106827715278,84
+LightGBM (Δ),rolling-normalised,0.1,Lower middle income,0.9625,15.061686270101978,80
+LightGBM (Δ),rolling-normalised,0.1,Upper middle income,0.875,6.472054067340473,24
+LightGBM (Δ),rolling-normalised,0.2,High income,1.0,0.46986180042916126,4
+LightGBM (Δ),rolling-normalised,0.2,Low income,0.8571428571428571,8.023350078911307,84
+LightGBM (Δ),rolling-normalised,0.2,Lower middle income,0.9125,9.27914990932696,80
+LightGBM (Δ),rolling-normalised,0.2,Upper middle income,0.75,4.073279227316497,24
+LightGBM (Δ),split,0.05,High income,1.0,7.029178144079161,4
+LightGBM (Δ),split,0.05,Low income,0.9761904761904762,14.05835628815832,84
+LightGBM (Δ),split,0.05,Lower middle income,0.975,14.058356288158322,80
+LightGBM (Δ),split,0.05,Upper middle income,1.0,12.149524990754438,24
+LightGBM (Δ),split,0.1,High income,1.0,4.890041959436289,4
+LightGBM (Δ),split,0.1,Low income,0.9404761904761905,9.780083918872577,84
+LightGBM (Δ),split,0.1,Lower middle income,0.9375,9.780083918872577,80
+LightGBM (Δ),split,0.1,Upper middle income,1.0,8.663476228177364,24
+LightGBM (Δ),split,0.2,High income,1.0,3.066064538748577,4
+LightGBM (Δ),split,0.2,Low income,0.8809523809523809,6.132129077497154,84
+LightGBM (Δ),split,0.2,Lower middle income,0.8625,6.132129077497154,80
+LightGBM (Δ),split,0.2,Upper middle income,0.9583333333333334,5.5276112865260325,24
+LightGBM (Δ),split-normalised,0.05,High income,1.0,0.8990169368822327,4
+LightGBM (Δ),split-normalised,0.05,Low income,0.9166666666666666,15.303836885555262,84
+LightGBM (Δ),split-normalised,0.05,Lower middle income,0.9625,17.717825792075043,80
+LightGBM (Δ),split-normalised,0.05,Upper middle income,0.9583333333333334,7.653124560240074,24
+LightGBM (Δ),split-normalised,0.1,High income,1.0,0.7167304707594042,4
+LightGBM (Δ),split-normalised,0.1,Low income,0.8809523809523809,12.200800413670086,84
+LightGBM (Δ),split-normalised,0.1,Lower middle income,0.9625,14.12532411772634,80
+LightGBM (Δ),split-normalised,0.1,Upper middle income,0.9166666666666666,6.164147942793435,24
+LightGBM (Δ),split-normalised,0.2,High income,1.0,0.41142430332062585,4
+LightGBM (Δ),split-normalised,0.2,Low income,0.7023809523809523,7.003617140526539,84
+LightGBM (Δ),split-normalised,0.2,Lower middle income,0.9,8.108350169842895,80
+LightGBM (Δ),split-normalised,0.2,Upper middle income,0.875,3.632362342225502,24
+Persistence,aci-normalised,0.05,High income,1.0,0.7484934156088259,4
+Persistence,aci-normalised,0.05,Low income,0.9166666666666666,12.722891301114098,84
+Persistence,aci-normalised,0.05,Lower middle income,0.9375,14.791295085279618,80
+Persistence,aci-normalised,0.05,Upper middle income,0.9583333333333334,6.514707251703578,24
+Persistence,aci-normalised,0.1,High income,1.0,0.44590892597967846,4
+Persistence,aci-normalised,0.1,Low income,0.8452380952380952,7.5178672333955,84
+Persistence,aci-normalised,0.1,Lower middle income,0.8375,8.762099129172674,80
+Persistence,aci-normalised,0.1,Upper middle income,0.875,3.938829704886288,24
+Persistence,aci-normalised,0.2,High income,1.0,0.3229796255692418,4
+Persistence,aci-normalised,0.2,Low income,0.7380952380952381,5.452869627132641,84
+Persistence,aci-normalised,0.2,Lower middle income,0.75,6.364710341307701,80
+Persistence,aci-normalised,0.2,Upper middle income,0.75,2.8638058115772353,24
+Persistence,mondrian-normalised,0.05,High income,1.0,2.016129032258068,4
+Persistence,mondrian-normalised,0.05,Low income,0.9404761904761905,14.609762332606005,84
+Persistence,mondrian-normalised,0.05,Lower middle income,0.95,16.643114910297676,80
+Persistence,mondrian-normalised,0.05,Upper middle income,0.9166666666666666,12.165802611367141,24
+Persistence,mondrian-normalised,0.1,High income,1.0,0.6445312500000018,4
+Persistence,mondrian-normalised,0.1,Low income,0.8690476190476191,10.627226718673795,84
+Persistence,mondrian-normalised,0.1,Lower middle income,0.7875,8.175006454422642,80
+Persistence,mondrian-normalised,0.1,Upper middle income,0.9166666666666666,4.89402830364762,24
+Persistence,mondrian-normalised,0.2,High income,1.0,0.4713114754098348,4
+Persistence,mondrian-normalised,0.2,Low income,0.75,6.349482758620728,84
+Persistence,mondrian-normalised,0.2,Lower middle income,0.675,6.018458780855463,80
+Persistence,mondrian-normalised,0.2,Upper middle income,0.8333333333333334,3.651029143897988,24
+Persistence,rolling-5y-normalised,0.05,High income,1.0,0.7503444137261133,4
+Persistence,rolling-5y-normalised,0.05,Low income,0.9285714285714286,12.875620671895309,84
+Persistence,rolling-5y-normalised,0.05,Lower middle income,0.95,14.855249724469028,80
+Persistence,rolling-5y-normalised,0.05,Upper middle income,0.9166666666666666,6.564223983337381,24
+Persistence,rolling-5y-normalised,0.1,High income,1.0,0.4985268802966103,4
+Persistence,rolling-5y-normalised,0.1,Low income,0.8571428571428571,8.50992761299435,84
+Persistence,rolling-5y-normalised,0.1,Lower middle income,0.8625,9.849275688559326,80
+Persistence,rolling-5y-normalised,0.1,Upper middle income,0.875,4.428145855402542,24
+Persistence,rolling-5y-normalised,0.2,High income,1.0,0.350814256140108,4
+Persistence,rolling-5y-normalised,0.2,Low income,0.7380952380952381,6.014960040966693,84
+Persistence,rolling-5y-normalised,0.2,Lower middle income,0.75,6.958517702389716,80
+Persistence,rolling-5y-normalised,0.2,Upper middle income,0.8333333333333334,3.1479522066044456,24
+Persistence,rolling-normalised,0.05,High income,1.0,0.9530138691322904,4
+Persistence,rolling-normalised,0.05,Low income,0.9523809523809523,16.26655557813453,84
+Persistence,rolling-normalised,0.05,Lower middle income,0.95,18.821155761024187,80
+Persistence,rolling-normalised,0.05,Upper middle income,0.9583333333333334,8.20165184921764,24
+Persistence,rolling-normalised,0.1,High income,1.0,0.6577960194955026,4
+Persistence,rolling-normalised,0.1,Low income,0.9166666666666666,11.22405739054332,84
+Persistence,rolling-normalised,0.1,Lower middle income,0.9375,12.990829501476679,80
+Persistence,rolling-normalised,0.1,Upper middle income,0.9166666666666666,5.772462523508314,24
+Persistence,rolling-normalised,0.2,High income,1.0,0.4088402987184079,4
+Persistence,rolling-normalised,0.2,Low income,0.8333333333333334,6.966387494269982,84
+Persistence,rolling-normalised,0.2,Lower middle income,0.8,8.064227590054829,80
+Persistence,rolling-normalised,0.2,Upper middle income,0.875,3.6565219776848967,24
+Persistence,split,0.05,High income,1.0,8.5,4
+Persistence,split,0.05,Low income,0.9761904761904762,16.938095238095237,84
+Persistence,split,0.05,Lower middle income,0.9625,17.0,80
+Persistence,split,0.05,Upper middle income,1.0,14.629166666666668,24
+Persistence,split,0.1,High income,1.0,5.299999999999997,4
+Persistence,split,0.1,Low income,0.9404761904761905,10.599999999999994,84
+Persistence,split,0.1,Lower middle income,0.925,10.599999999999994,80
+Persistence,split,0.1,Upper middle income,1.0,9.458333333333329,24
+Persistence,split,0.2,High income,1.0,3.1000000000000014,4
+Persistence,split,0.2,Low income,0.8452380952380952,6.200000000000001,84
+Persistence,split,0.2,Lower middle income,0.7625,6.200000000000003,80
+Persistence,split,0.2,Upper middle income,0.9583333333333334,5.64166666666667,24
+Persistence,split-normalised,0.05,High income,1.0,0.8833333333333312,4
+Persistence,split-normalised,0.05,Low income,0.9404761904761905,15.036857142857105,84
+Persistence,split-normalised,0.05,Lower middle income,0.95,17.40873333333329,80
+Persistence,split-normalised,0.05,Upper middle income,0.9583333333333334,7.619527777777759,24
+Persistence,split-normalised,0.1,High income,1.0,0.5208333333333331,4
+Persistence,split-normalised,0.1,Low income,0.8452380952380952,8.866071428571425,84
+Persistence,split-normalised,0.1,Lower middle income,0.8875,10.26458333333333,80
+Persistence,split-normalised,0.1,Upper middle income,0.9166666666666666,4.609895833333332,24
+Persistence,split-normalised,0.2,High income,1.0,0.36262798634812277,4
+Persistence,split-normalised,0.2,Low income,0.8095238095238095,6.1729644076060435,84
+Persistence,split-normalised,0.2,Lower middle income,0.7625,7.146672354948803,80
+Persistence,split-normalised,0.2,Upper middle income,0.8333333333333334,3.25006399317406,24
+Ridge,aci-normalised,0.05,High income,1.0,0.91927142251597,4
+Ridge,aci-normalised,0.05,Low income,0.9404761904761905,14.386798676761083,84
+Ridge,aci-normalised,0.05,Lower middle income,0.9625,16.705237319000933,80
+Ridge,aci-normalised,0.05,Upper middle income,0.9166666666666666,7.064724737412079,24
+Ridge,aci-normalised,0.1,High income,1.0,0.5612080863914981,4
+Ridge,aci-normalised,0.1,Low income,0.8690476190476191,8.374283594807812,84
+Ridge,aci-normalised,0.1,Lower middle income,0.925,9.681730789970832,80
+Ridge,aci-normalised,0.1,Upper middle income,0.9166666666666666,4.18366738506374,24
+Ridge,aci-normalised,0.2,High income,1.0,0.41563284078163926,4
+Ridge,aci-normalised,0.2,Low income,0.7261904761904762,5.829757284534729,84
+Ridge,aci-normalised,0.2,Lower middle income,0.8375,6.756030922707801,80
+Ridge,aci-normalised,0.2,Upper middle income,0.8333333333333334,2.9473318442877976,24
+Ridge,mondrian-normalised,0.05,High income,1.0,1.4845188917632963,4
+Ridge,mondrian-normalised,0.05,Low income,0.9166666666666666,13.89591746994267,84
+Ridge,mondrian-normalised,0.05,Lower middle income,0.95,13.175127486320864,80
+Ridge,mondrian-normalised,0.05,Upper middle income,0.9583333333333334,8.580988589163994,24
+Ridge,mondrian-normalised,0.1,High income,1.0,0.813489729661019,4
+Ridge,mondrian-normalised,0.1,Low income,0.8928571428571429,10.916625125239342,84
+Ridge,mondrian-normalised,0.1,Lower middle income,0.9375,8.863043909119563,80
+Ridge,mondrian-normalised,0.1,Upper middle income,0.9166666666666666,4.776818588917521,24
+Ridge,mondrian-normalised,0.2,High income,1.0,0.6755731484187102,4
+Ridge,mondrian-normalised,0.2,Low income,0.8333333333333334,8.352419599152462,84
+Ridge,mondrian-normalised,0.2,Lower middle income,0.85,6.271111392077119,80
+Ridge,mondrian-normalised,0.2,Upper middle income,0.875,3.6727639534115806,24
+Ridge,rolling-5y-normalised,0.05,High income,1.0,0.9129929516443606,4
+Ridge,rolling-5y-normalised,0.05,Low income,0.9404761904761905,14.29737533760597,84
+Ridge,rolling-5y-normalised,0.05,Lower middle income,0.9625,16.556848589817218,80
+Ridge,rolling-5y-normalised,0.05,Upper middle income,0.9166666666666666,7.023694481634088,24
+Ridge,rolling-5y-normalised,0.1,High income,1.0,0.6222282802141076,4
+Ridge,rolling-5y-normalised,0.1,Low income,0.8809523809523809,9.435342161788796,84
+Ridge,rolling-5y-normalised,0.1,Lower middle income,0.9375,10.885993492959738,80
+Ridge,rolling-5y-normalised,0.1,Upper middle income,0.9166666666666666,4.688885918703785,24
+Ridge,rolling-5y-normalised,0.2,High income,1.0,0.44009898963251814,4
+Ridge,rolling-5y-normalised,0.2,Low income,0.7261904761904762,6.28286794924152,84
+Ridge,rolling-5y-normalised,0.2,Lower middle income,0.9125,7.25746376631582,80
+Ridge,rolling-5y-normalised,0.2,Upper middle income,0.875,3.1673482420928036,24
+Ridge,rolling-normalised,0.05,High income,1.0,0.9804816952742454,4
+Ridge,rolling-normalised,0.05,Low income,0.9523809523809523,15.455920116238824,84
+Ridge,rolling-normalised,0.05,Lower middle income,0.9625,17.891851563114948,80
+Ridge,rolling-normalised,0.05,Upper middle income,0.9583333333333334,7.553091393381519,24
+Ridge,rolling-normalised,0.1,High income,1.0,0.7415276404085727,4
+Ridge,rolling-normalised,0.1,Low income,0.8928571428571429,11.402838755933558,84
+Ridge,rolling-normalised,0.1,Lower middle income,0.9625,13.1850829240824,80
+Ridge,rolling-normalised,0.1,Upper middle income,0.9166666666666666,5.639986868167264,24
+Ridge,rolling-normalised,0.2,High income,1.0,0.48677884086068834,4
+Ridge,rolling-normalised,0.2,Low income,0.7619047619047619,7.054718208398732,84
+Ridge,rolling-normalised,0.2,Lower middle income,0.9125,8.161606381383043,80
+Ridge,rolling-normalised,0.2,Upper middle income,0.9166666666666666,3.553373840994667,24
+Ridge,split,0.05,High income,1.0,7.666420396430663,4
+Ridge,split,0.05,Low income,0.9761904761904762,14.97642010341448,84
+Ridge,split,0.05,Lower middle income,0.9625,14.981694496023906,80
+Ridge,split,0.05,Upper middle income,1.0,12.651932434017828,24
+Ridge,split,0.1,High income,1.0,4.7201106580160435,4
+Ridge,split,0.1,Low income,0.9166666666666666,9.089075019194667,84
+Ridge,split,0.1,Lower middle income,0.925,9.089075019194667,80
+Ridge,split,0.1,Upper middle income,1.0,7.953716708131563,24
+Ridge,split,0.2,High income,1.0,2.9650225094009137,4
+Ridge,split,0.2,Low income,0.9047619047619048,5.578898721964407,84
+Ridge,split,0.2,Lower middle income,0.875,5.578898721964407,80
+Ridge,split,0.2,Upper middle income,0.9583333333333334,4.946705049318843,24
+Ridge,split-normalised,0.05,High income,1.0,1.0865951836721055,4
+Ridge,split-normalised,0.05,Low income,0.9523809523809523,15.508197960113508,84
+Ridge,split-normalised,0.05,Lower middle income,0.9625,17.954422270773915,80
+Ridge,split-normalised,0.05,Upper middle income,0.9583333333333334,7.60735106969364,24
+Ridge,split-normalised,0.1,High income,1.0,0.858248241526547,4
+Ridge,split-normalised,0.1,Low income,0.9047619047619048,11.621080584961403,84
+Ridge,split-normalised,0.1,Lower middle income,0.9625,13.454160734969246,80
+Ridge,split-normalised,0.1,Upper middle income,0.9166666666666666,5.766449514771964,24
+Ridge,split-normalised,0.2,High income,0.75,0.5547745850823128,4
+Ridge,split-normalised,0.2,Low income,0.75,6.5019439509162105,84
+Ridge,split-normalised,0.2,Lower middle income,0.9125,7.527544307591446,80
+Ridge,split-normalised,0.2,Upper middle income,0.8333333333333334,3.286948464359366,24
+Ridge (Δ),aci-normalised,0.05,High income,1.0,0.9193157511013457,4
+Ridge (Δ),aci-normalised,0.05,Low income,0.9642857142857143,15.643288639776623,84
+Ridge (Δ),aci-normalised,0.05,Lower middle income,0.9625,18.131071324651373,80
+Ridge (Δ),aci-normalised,0.05,Upper middle income,0.8333333333333334,7.695669516970189,24
+Ridge (Δ),aci-normalised,0.1,High income,1.0,0.5390382374874392,4
+Ridge (Δ),aci-normalised,0.1,Low income,0.9047619047619048,9.236559320099248,84
+Ridge (Δ),aci-normalised,0.1,Lower middle income,0.9375,10.673705561073877,80
+Ridge (Δ),aci-normalised,0.1,Upper middle income,0.7916666666666666,4.625831635847597,24
+Ridge (Δ),aci-normalised,0.2,High income,1.0,0.30252487196599903,4
+Ridge (Δ),aci-normalised,0.2,Low income,0.7738095238095238,5.158139024071098,84
+Ridge (Δ),aci-normalised,0.2,Lower middle income,0.825,5.986320606353419,80
+Ridge (Δ),aci-normalised,0.2,Upper middle income,0.7083333333333334,2.621139679687058,24
+Ridge (Δ),mondrian-normalised,0.05,High income,1.0,1.5221012694107656,4
+Ridge (Δ),mondrian-normalised,0.05,Low income,0.9642857142857143,17.57695970376888,84
+Ridge (Δ),mondrian-normalised,0.05,Lower middle income,0.9875,22.823293989979053,80
+Ridge (Δ),mondrian-normalised,0.05,Upper middle income,0.875,11.020682707196123,24
+Ridge (Δ),mondrian-normalised,0.1,High income,1.0,0.5,4
+Ridge (Δ),mondrian-normalised,0.1,Low income,0.9285714285714286,11.890795254652224,84
+Ridge (Δ),mondrian-normalised,0.1,Lower middle income,0.9375,10.559825300346144,80
+Ridge (Δ),mondrian-normalised,0.1,Upper middle income,0.7916666666666666,4.393234761912557,24
+Ridge (Δ),mondrian-normalised,0.2,High income,1.0,0.3615162934433782,4
+Ridge (Δ),mondrian-normalised,0.2,Low income,0.8333333333333334,7.255791216962311,84
+Ridge (Δ),mondrian-normalised,0.2,Lower middle income,0.775,5.160921458696317,80
+Ridge (Δ),mondrian-normalised,0.2,Upper middle income,0.7083333333333334,2.789729559372089,24
+Ridge (Δ),rolling-5y-normalised,0.05,High income,1.0,0.9433615906444353,4
+Ridge (Δ),rolling-5y-normalised,0.05,Low income,0.9642857142857143,16.110571279257822,84
+Ridge (Δ),rolling-5y-normalised,0.05,Lower middle income,0.9625,18.64192263238349,80
+Ridge (Δ),rolling-5y-normalised,0.05,Upper middle income,0.8333333333333334,7.884827726252297,24
+Ridge (Δ),rolling-5y-normalised,0.1,High income,1.0,0.5784496537506797,4
+Ridge (Δ),rolling-5y-normalised,0.1,Low income,0.9166666666666666,9.958523429773303,84
+Ridge (Δ),rolling-5y-normalised,0.1,Lower middle income,0.9375,11.48472192598113,80
+Ridge (Δ),rolling-5y-normalised,0.1,Upper middle income,0.7916666666666666,4.964717711318923,24
+Ridge (Δ),rolling-5y-normalised,0.2,High income,1.0,0.36009680890054185,4
+Ridge (Δ),rolling-5y-normalised,0.2,Low income,0.7976190476190477,6.171408156131421,84
+Ridge (Δ),rolling-5y-normalised,0.2,Lower middle income,0.8875,7.129762221251115,80
+Ridge (Δ),rolling-5y-normalised,0.2,Upper middle income,0.7083333333333334,3.1204281030943597,24
+Ridge (Δ),rolling-normalised,0.05,High income,1.0,0.9467537497288268,4
+Ridge (Δ),rolling-normalised,0.05,Low income,0.9642857142857143,16.11610533969199,84
+Ridge (Δ),rolling-normalised,0.05,Lower middle income,0.9625,18.6598914083741,80
+Ridge (Δ),rolling-normalised,0.05,Upper middle income,0.8333333333333334,7.905680347976248,24
+Ridge (Δ),rolling-normalised,0.1,High income,1.0,0.6975916411708518,4
+Ridge (Δ),rolling-normalised,0.1,Low income,0.9166666666666666,11.902123574033778,84
+Ridge (Δ),rolling-normalised,0.1,Lower middle income,0.9625,13.770714744296535,80
+Ridge (Δ),rolling-normalised,0.1,Upper middle income,0.7916666666666666,5.909555246361426,24
+Ridge (Δ),rolling-normalised,0.2,High income,1.0,0.44255734278035025,4
+Ridge (Δ),rolling-normalised,0.2,Low income,0.8690476190476191,7.571438890621992,84
+Ridge (Δ),rolling-normalised,0.2,Lower middle income,0.9125,8.753431730919882,80
+Ridge (Δ),rolling-normalised,0.2,Upper middle income,0.75,3.8147564261025155,24
+Ridge (Δ),split,0.05,High income,1.0,7.374157909684399,4
+Ridge (Δ),split,0.05,Low income,0.9761904761904762,14.739379932747665,84
+Ridge (Δ),split,0.05,Lower middle income,0.9625,14.748315819368798,80
+Ridge (Δ),split,0.05,Upper middle income,1.0,12.498835195129303,24
+Ridge (Δ),split,0.1,High income,1.0,4.524387156768196,4
+Ridge (Δ),split,0.1,Low income,0.9285714285714286,9.048774313536395,84
+Ridge (Δ),split,0.1,Lower middle income,0.9125,9.048774313536393,80
+Ridge (Δ),split,0.1,Upper middle income,1.0,7.942725566042198,24
+Ridge (Δ),split,0.2,High income,1.0,2.7223624723789683,4
+Ridge (Δ),split,0.2,Low income,0.8928571428571429,5.444724944757937,84
+Ridge (Δ),split,0.2,Lower middle income,0.825,5.444724944757937,80
+Ridge (Δ),split,0.2,Upper middle income,0.875,4.841243115761708,24
+Ridge (Δ),split-normalised,0.05,High income,1.0,1.0812660923003345,4
+Ridge (Δ),split-normalised,0.05,Low income,0.9642857142857143,18.406238222643978,84
+Ridge (Δ),split-normalised,0.05,Lower middle income,0.9875,21.27866899200438,80
+Ridge (Δ),split-normalised,0.05,Upper middle income,0.875,8.954378655365536,24
+Ridge (Δ),split-normalised,0.1,High income,1.0,0.7300871188366138,4
+Ridge (Δ),split-normalised,0.1,Low income,0.9166666666666666,12.428168725795839,84
+Ridge (Δ),split-normalised,0.1,Lower middle income,0.9625,14.388556938031986,80
+Ridge (Δ),split-normalised,0.1,Upper middle income,0.7916666666666666,6.17715912226027,24
+Ridge (Δ),split-normalised,0.2,High income,1.0,0.4042849731186623,4
+Ridge (Δ),split-normalised,0.2,Low income,0.8690476190476191,6.882085342402829,84
+Ridge (Δ),split-normalised,0.2,Lower middle income,0.9125,7.967648250222597,80
+Ridge (Δ),split-normalised,0.2,Upper middle income,0.75,3.487252537354429,24
+XGBoost (Δ),aci-normalised,0.05,High income,1.0,0.8800790161269241,4
+XGBoost (Δ),aci-normalised,0.05,Low income,0.9523809523809523,14.990308386294585,84
+XGBoost (Δ),aci-normalised,0.05,Lower middle income,0.9625,17.373992857245028,80
+XGBoost (Δ),aci-normalised,0.05,Upper middle income,0.9166666666666666,7.405670193875339,24
+XGBoost (Δ),aci-normalised,0.1,High income,1.0,0.5569940122622619,4
+XGBoost (Δ),aci-normalised,0.1,Low income,0.8690476190476191,9.496960347417538,84
+XGBoost (Δ),aci-normalised,0.1,Lower middle income,0.925,11.01050962968765,80
+XGBoost (Δ),aci-normalised,0.1,Upper middle income,0.875,4.780581671562087,24
+XGBoost (Δ),aci-normalised,0.2,High income,1.0,0.31647047306966886,4
+XGBoost (Δ),aci-normalised,0.2,Low income,0.75,5.372196198329912,84
+XGBoost (Δ),aci-normalised,0.2,Lower middle income,0.8125,6.237344935324642,80
+XGBoost (Δ),aci-normalised,0.2,Upper middle income,0.7083333333333334,2.747078765337715,24
+XGBoost (Δ),mondrian-normalised,0.05,High income,1.0,1.648564581332812,4
+XGBoost (Δ),mondrian-normalised,0.05,Low income,0.9404761904761905,18.490905174738696,84
+XGBoost (Δ),mondrian-normalised,0.05,Lower middle income,0.9625,15.634659995996406,80
+XGBoost (Δ),mondrian-normalised,0.05,Upper middle income,0.875,10.274438276628985,24
+XGBoost (Δ),mondrian-normalised,0.1,High income,1.0,0.5000770701517467,4
+XGBoost (Δ),mondrian-normalised,0.1,Low income,0.8571428571428571,10.91274097715104,84
+XGBoost (Δ),mondrian-normalised,0.1,Lower middle income,0.875,7.715754491775456,80
+XGBoost (Δ),mondrian-normalised,0.1,Upper middle income,0.75,3.9553307163664395,24
+XGBoost (Δ),mondrian-normalised,0.2,High income,1.0,0.3028011682361486,4
+XGBoost (Δ),mondrian-normalised,0.2,Low income,0.8095238095238095,8.914928029366791,84
+XGBoost (Δ),mondrian-normalised,0.2,Lower middle income,0.775,6.233399075178924,80
+XGBoost (Δ),mondrian-normalised,0.2,Upper middle income,0.75,2.687737692542557,24
+XGBoost (Δ),rolling-5y-normalised,0.05,High income,1.0,0.9094913678509848,4
+XGBoost (Δ),rolling-5y-normalised,0.05,Low income,0.9523809523809523,15.500507024134091,84
+XGBoost (Δ),rolling-5y-normalised,0.05,Lower middle income,0.9625,17.941178498719417,80
+XGBoost (Δ),rolling-5y-normalised,0.05,Upper middle income,0.9583333333333334,7.642150457352397,24
+XGBoost (Δ),rolling-5y-normalised,0.1,High income,1.0,0.5758436879819985,4
+XGBoost (Δ),rolling-5y-normalised,0.1,Low income,0.8690476190476191,9.892318791093594,84
+XGBoost (Δ),rolling-5y-normalised,0.1,Lower middle income,0.925,11.410314344716111,80
+XGBoost (Δ),rolling-5y-normalised,0.1,Upper middle income,0.875,4.9484676885438565,24
+XGBoost (Δ),rolling-5y-normalised,0.2,High income,1.0,0.35564848941004346,4
+XGBoost (Δ),rolling-5y-normalised,0.2,Low income,0.8095238095238095,6.0958768177427745,84
+XGBoost (Δ),rolling-5y-normalised,0.2,Lower middle income,0.8625,7.043248491445963,80
+XGBoost (Δ),rolling-5y-normalised,0.2,Upper middle income,0.75,3.0979490320662753,24
+XGBoost (Δ),rolling-normalised,0.05,High income,1.0,0.9227921328932327,4
+XGBoost (Δ),rolling-normalised,0.05,Low income,0.9523809523809523,15.71718190282755,84
+XGBoost (Δ),rolling-normalised,0.05,Lower middle income,0.9625,18.19536868473394,80
+XGBoost (Δ),rolling-normalised,0.05,Upper middle income,0.9583333333333334,7.744653737708483,24
+XGBoost (Δ),rolling-normalised,0.1,High income,1.0,0.7163073387437731,4
+XGBoost (Δ),rolling-normalised,0.1,Low income,0.8928571428571429,12.199000594101339,84
+XGBoost (Δ),rolling-normalised,0.1,Lower middle income,0.9625,14.122000772917607,80
+XGBoost (Δ),rolling-normalised,0.1,Upper middle income,0.875,6.075550485808269,24
+XGBoost (Δ),rolling-normalised,0.2,High income,1.0,0.44172474131708384,4
+XGBoost (Δ),rolling-normalised,0.2,Low income,0.8571428571428571,7.548660079269017,84
+XGBoost (Δ),rolling-normalised,0.2,Lower middle income,0.9,8.730807387110646,80
+XGBoost (Δ),rolling-normalised,0.2,Upper middle income,0.8333333333333334,3.8198010645443943,24
+XGBoost (Δ),split,0.05,High income,1.0,7.539369763289862,4
+XGBoost (Δ),split,0.05,Low income,0.9642857142857143,15.067346591608853,84
+XGBoost (Δ),split,0.05,Lower middle income,0.975,15.078585386276231,80
+XGBoost (Δ),split,0.05,Upper middle income,1.0,12.786101321379334,24
+XGBoost (Δ),split,0.1,High income,1.0,4.744690622245258,4
+XGBoost (Δ),split,0.1,Low income,0.9523809523809523,9.489227104187023,84
+XGBoost (Δ),split,0.1,Lower middle income,0.95,9.489227104187023,80
+XGBoost (Δ),split,0.1,Upper middle income,1.0,8.361012596885374,24
+XGBoost (Δ),split,0.2,High income,1.0,2.9635067118753824,4
+XGBoost (Δ),split,0.2,Low income,0.8809523809523809,5.926859283447271,84
+XGBoost (Δ),split,0.2,Lower middle income,0.85,5.926859283447271,80
+XGBoost (Δ),split,0.2,Upper middle income,0.9583333333333334,5.297643392284717,24
+XGBoost (Δ),split-normalised,0.05,High income,1.0,1.0980639805572938,4
+XGBoost (Δ),split-normalised,0.05,Low income,0.9285714285714286,18.69087432056071,84
+XGBoost (Δ),split-normalised,0.05,Lower middle income,0.9875,21.613283310215486,80
+XGBoost (Δ),split-normalised,0.05,Upper middle income,0.9166666666666666,9.138501642146254,24
+XGBoost (Δ),split-normalised,0.1,High income,1.0,0.7167891914684755,4
+XGBoost (Δ),split-normalised,0.1,Low income,0.8809523809523809,12.200488053728769,84
+XGBoost (Δ),split-normalised,0.1,Lower middle income,0.9625,14.12496248691009,80
+XGBoost (Δ),split-normalised,0.1,Upper middle income,0.9166666666666666,6.109974623014438,24
+XGBoost (Δ),split-normalised,0.2,High income,1.0,0.36128593046044233,4
+XGBoost (Δ),split-normalised,0.2,Low income,0.7380952380952381,6.148806827769166,84
+XGBoost (Δ),split-normalised,0.2,Lower middle income,0.825,7.118704218963773,80
+XGBoost (Δ),split-normalised,0.2,Upper middle income,0.75,3.1584382559722,24

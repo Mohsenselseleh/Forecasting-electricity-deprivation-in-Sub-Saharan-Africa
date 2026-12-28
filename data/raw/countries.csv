@@ -1,0 +1,49 @@
+iso3,country,income_group,lending,capital,lon,lat
+AGO,Angola,Lower middle income,IBRD,Luanda,13.242,-8.81155
+BDI,Burundi,Low income,IDA,Bujumbura,29.3639,-3.3784
+BEN,Benin,Lower middle income,IDA,Porto-Novo,2.6323,6.4779
+BFA,Burkina Faso,Low income,IDA,Ouagadougou,-1.53395,12.3605
+BWA,Botswana,Upper middle income,IBRD,Gaborone,25.9201,-24.6544
+CAF,Central African Republic,Low income,IDA,Bangui,21.6407,5.63056
+CIV,Cote d'Ivoire,Lower middle income,Blend,Yamoussoukro,-4.0305,5.332
+CMR,Cameroon,Lower middle income,Blend,Yaounde,11.5174,3.8721
+COD,"Congo, Dem. Rep.",Low income,IDA,Kinshasa,15.3222,-4.325
+COG,"Congo, Rep.",Lower middle income,Blend,Brazzaville,15.2662,-4.2767
+COM,Comoros,Lower middle income,IDA,Moroni,43.2418,-11.6986
+CPV,Cabo Verde,Upper middle income,Blend,Praia,-23.5087,14.9218
+ERI,Eritrea,Low income,IDA,Asmara,38.9183,15.3315
+ETH,Ethiopia,Low income,IDA,Addis Ababa,38.7468,9.02274
+GAB,Gabon,Upper middle income,IBRD,Libreville,9.45162,0.38832
+GHA,Ghana,Lower middle income,IDA,Accra,-0.20795,5.57045
+GIN,Guinea,Lower middle income,IDA,Conakry,-13.7,9.51667
+GMB,"Gambia, The",Low income,IDA,Banjul,-16.5885,13.4495
+GNB,Guinea-Bissau,Low income,IDA,Bissau,-15.1804,11.8037
+GNQ,Equatorial Guinea,Upper middle income,IBRD,Malabo,8.7741,3.7523
+KEN,Kenya,Lower middle income,Blend,Nairobi,36.8126,-1.27975
+LBR,Liberia,Low income,IDA,Monrovia,-10.7957,6.30039
+LSO,Lesotho,Lower middle income,IDA,Maseru,27.7167,-29.5208
+MDG,Madagascar,Low income,IDA,Antananarivo,45.7167,-20.4667
+MLI,Mali,Low income,IDA,Bamako,-7.50034,13.5667
+MOZ,Mozambique,Low income,IDA,Maputo,32.5713,-25.9664
+MRT,Mauritania,Lower middle income,IDA,Nouakchott,-15.9824,18.2367
+MUS,Mauritius,Upper middle income,IBRD,Port Louis,57.4977,-20.1605
+MWI,Malawi,Low income,IDA,Lilongwe,33.7703,-13.9899
+NAM,Namibia,Lower middle income,IBRD,Windhoek,17.0931,-22.5648
+NER,Niger,Low income,IDA,Niamey,2.1073,13.514
+NGA,Nigeria,Lower middle income,Blend,Abuja,7.48906,9.05804
+RWA,Rwanda,Low income,IDA,Kigali,30.0587,-1.95325
+SDN,Sudan,Low income,IDA,Khartoum,32.5363,15.5932
+SEN,Senegal,Lower middle income,IDA,Dakar,-17.4734,14.7247
+SLE,Sierra Leone,Low income,IDA,Freetown,-13.2134,8.4821
+SOM,"Somalia, Fed. Rep.",Low income,IDA,Mogadishu,45.3254,2.07515
+SSD,South Sudan,Low income,IDA,Juba,31.6,4.85
+STP,Sao Tome and Principe,Lower middle income,IDA,Sao Tome,6.6071,0.20618
+SWZ,Eswatini,Lower middle income,Blend,Mbabane,31.4659,-26.5225
+SYC,Seychelles,High income,IBRD,Victoria,55.4466,-4.6309
+TCD,Chad,Low income,IDA,N'Djamena,15.0445,12.1048
+TGO,Togo,Lower middle income,IDA,Lome,1.2255,6.1228
+TZA,Tanzania,Lower middle income,IDA,Dodoma,35.7382,-6.17486
+UGA,Uganda,Low income,IDA,Kampala,32.5729,0.314269
+ZAF,South Africa,Upper middle income,IBRD,Pretoria,28.1871,-25.746
+ZMB,Zambia,Lower middle income,IDA,Lusaka,28.2937,-15.3982
+ZWE,Zimbabwe,Lower middle income,Blend,Harare,31.0672,-17.8312
